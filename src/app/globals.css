@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #1a56db;
+  --color-primary-dark: #1e40af;
+  --color-accent: #dc2626;
+  --color-bg: #ffffff;
+  --color-bg-gray: #f9fafb;
+  --color-text: #111827;
+  --color-text-secondary: #4b5563;
+  --color-border: #e5e7eb;
+  --color-category-svijet: #1a56db;
+  --color-category-balkan: #7c3aed;
+  --color-category-sport: #059669;
+  --color-category-tehnologija: #ea580c;
+  --color-category-ekonomija: #ca8a04;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
